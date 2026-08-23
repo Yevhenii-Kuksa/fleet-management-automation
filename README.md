@@ -392,11 +392,67 @@ This project demonstrates practical experience with:
 
 ## Screenshots
 
-Screenshots of the system architecture, Telegram interface, financial reports, and AI analytics will be added here.
+### Operations Journal
 
-```text
-/screenshots
-```
+Central transaction database with income, expenses, vehicles, categories, payment methods, comments, and automatically generated operation IDs.
+
+![Operations Journal](screenshots/01-operations-journal.png)
+
+---
+
+### Weekly Financial Report
+
+Automatic weekly calculation of fleet income, expenses, profit, number of operations, and financial results by vehicle.
+
+![Weekly Financial Report](screenshots/02-weekly-financial-report.png)
+
+---
+
+### Monthly Financial Report
+
+Monthly financial overview with income, expenses, profit, vehicle-level performance, and expense categories.
+
+![Monthly Financial Report](screenshots/03-monthly-financial-report.png)
+
+---
+
+### n8n Workflow — Full System Overview
+
+High-level view of the complete automation workflow, including Telegram interactions, financial operations, reporting, cash management, search, and AI analytics.
+
+![n8n Workflow Overview](screenshots/04-n8n-workflow-overview.png)
+
+---
+
+### n8n Workflow — Architecture
+
+Closer view of the multi-branch workflow architecture and business logic implemented in n8n.
+
+![n8n Workflow Architecture](screenshots/05-n8n-workflow-architecture.png)
+
+---
+
+### Telegram AI Analytics
+
+AI-powered financial analysis delivered directly inside Telegram, including profitability, expense categories, vehicle performance, period comparisons, and business insights.
+
+![Telegram AI Analytics](screenshots/06-telegram-ai-analytics.png)
+
+---
+
+### Telegram Operation Workflow
+
+Multi-step transaction entry directly from Telegram: vehicle selection, operation type, category, amount, payment method, validation, and confirmation.
+
+![Telegram Operation Workflow](screenshots/07-telegram-operation-workflow.png)
+
+---
+
+### Telegram Cash Management
+
+Cash management module for viewing employee balances, transferring money, reconciling cash, and reviewing cash history.
+
+![Telegram Cash Management](screenshots/08-telegram-cash-management.png)
 
 ---
 
