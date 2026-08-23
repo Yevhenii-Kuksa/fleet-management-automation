@@ -436,7 +436,7 @@ Closer view of the multi-branch workflow architecture and business logic impleme
 
 AI-powered financial analysis delivered directly inside Telegram, including profitability, expense categories, vehicle performance, period comparisons, and business insights.
 
-![Telegram AI Analytics](screenshots/06-telegram-ai-analytics.png)
+<img src="screenshots/06-telegram-ai-analytics.png" width="550" alt="Telegram AI Analytics">
 
 ---
 
@@ -444,7 +444,7 @@ AI-powered financial analysis delivered directly inside Telegram, including prof
 
 Multi-step transaction entry directly from Telegram: vehicle selection, operation type, category, amount, payment method, validation, and confirmation.
 
-![Telegram Operation Workflow](screenshots/07-telegram-operation-workflow.png)
+<img src="screenshots/06-telegram-ai-analytics.png" width="550" alt="Telegram AI Analytics">
 
 ---
 
@@ -452,7 +452,7 @@ Multi-step transaction entry directly from Telegram: vehicle selection, operatio
 
 Cash management module for viewing employee balances, transferring money, reconciling cash, and reviewing cash history.
 
-![Telegram Cash Management](screenshots/08-telegram-cash-management.png)
+<img src="screenshots/06-telegram-ai-analytics.png" width="550" alt="Telegram AI Analytics">
 
 ---
 
