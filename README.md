@@ -444,7 +444,7 @@ AI-powered financial analysis delivered directly inside Telegram, including prof
 
 Multi-step transaction entry directly from Telegram: vehicle selection, operation type, category, amount, payment method, validation, and confirmation.
 
-<img src="screenshots/06-telegram-ai-analytics.png" width="550" alt="Telegram AI Analytics">
+<img src="screenshots/07-telegram-operation-workflow.png" width="550" alt="Telegram Operation Workflow">
 
 ---
 
@@ -452,7 +452,7 @@ Multi-step transaction entry directly from Telegram: vehicle selection, operatio
 
 Cash management module for viewing employee balances, transferring money, reconciling cash, and reviewing cash history.
 
-<img src="screenshots/06-telegram-ai-analytics.png" width="550" alt="Telegram AI Analytics">
+<img src="screenshots/08-telegram-cash-management.png" width="550" alt="Telegram Cash Management">
 
 ---
 
